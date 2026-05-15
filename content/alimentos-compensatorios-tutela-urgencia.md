@@ -10,11 +10,11 @@ palavras-chave: alimentos compensatorios, tutela de urgencia, divorcio litigioso
 
 ## 1. Contexto e Metodologia
 
-Este artigo e o produto de um pipeline analítico composto por três fases: (i) classificação e delimitação do tema, (ii) pesquisa profunda com parágrafos atômicos e (iii) análise subsuntiva com FIRAC+, tríade Tarski-Pontes-Popper e antecipação adversarial.
+Este artigo é o produto de um pipeline analítico composto por três fases: (i) classificação e delimitação do tema, (ii) pesquisa profunda com parágrafos atômicos e (iii) análise subsuntiva com FIRAC+, tríade Tarski-Pontes-Popper e antecipação adversarial.
 
-O caso concreto que motivou a análise envolve duas ações de divórcio litigioso em comarcas distintas: uma ajuizada na capital pelo marido (Processo B) e outra ajuizada no interior pela esposa (Processo A). No Processo A, o juiz concedeu tutela provisória de urgência liminar fixando alimentos compensatorios em 30% dos vencimentos líquidos do réu, sem oitiva prévia. O réu, então, ofereceu contestação com reconvenção, alegando litigância de má-fé e abuso do direito de ação (lawfare).
+O caso concreto que motivou a análise envolve duas ações de divórcio litigioso em comarcas distintas: uma ajuizada na capital pelo marido (Processo B) e outra ajuizada no interior pela esposa (Processo A). No Processo A, o juiz concedeu tutela provisória de urgência liminar fixando alimentos compensatórios em 30% dos vencimentos líquidos do réu, sem oitiva prévia. O réu, então, ofereceu contestação com reconvenção, alegando litigância de má-fé e abuso do direito de ação (lawfare).
 
-A pergunta central que orientou a pesquisa: em ação de divórcio litigioso, a concessão liminar, inaudita altera parte, de alimentos compensatorios fixados em percentual dos vencimentos líquidos do réu e compatível com o devido processo legal e com a irreversibilidade do provimento?
+A pergunta central que orientou a pesquisa: em ação de divórcio litigioso, a concessão liminar, inaudita altera parte, de alimentos compensatórios fixados em percentual dos vencimentos líquidos do réu e compatível com o devido processo legal e com a irreversibilidade do provimento?
 
 ## 2. CDD e Delimitação do Tema
 
@@ -28,7 +28,7 @@ Classificação Decimal do Direito:
 - 343.3 — Litispendência e Prevenção
 - 343.4 — Litigância de Má-fé
 
-Recortes aplicados na delimitação: temporal (vigencia do CPC/2015, marco 2016 a dezembro 2025), geográfico (Brasil — STJ + TJSP, TJRS, TJRJ), material (Direito Civil de Família + Processual Civil), processual (Recursos Especiais e Agravos de Instrumento), dogmático (doutrina majoritária + jurisprudência preponderante).
+Recortes aplicados na delimitação: temporal (vigência do CPC/2015, marco 2016 a dezembro 2025), geográfico (Brasil — STJ + TJSP, TJRS, TJRJ), material (Direito Civil de Família + Processual Civil), processual (Recursos Especiais e Agravos de Instrumento), dogmático (doutrina majoritária + jurisprudência preponderante).
 
 ## 3. Pesquisa e Parágrafos Atômicos
 
