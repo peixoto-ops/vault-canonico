@@ -1,6 +1,6 @@
 ---
-title: Partilha de Bens no Divorcio Litigioso — Comunicabilidade e Jurisprudencia
-description: Analise dos criterios de comunicabilidade de bens no divorcio litigioso, com fundamento no art. 1.572 e 1.659 do Codigo Civil e jurisprudencia aplicavel.
+title: Partilha de Bens no Divórcio Litigioso — Comunicabilidade e Jurisprudência
+description: Análise dos critérios de comunicabilidade de bens no divórcio litigioso, com fundamento no art. 1.572 e 1.659 do Código Civil e jurisprudência aplicável.
 date: 2026-05-13
 tags:
   - direito-de-familia
@@ -14,7 +14,7 @@ draft: false
 # Contexto: Caso Parte Autora vs. Parte Requerida
 
 ## Visão Geral do Caso
-- **Partes**: Parte Autora vs. Parte Requerida (reu)
+- **Partes**: Parte Autora vs. Parte Requerida (réu)
 - **Natureza**: Divórcio litigioso com discussão sobre partilha de bens
 - **Bens em Discussão**: Imóvel adquirido na constância do casamento
 - **Teses Principais**:
@@ -38,7 +38,7 @@ draft: false
   - Gestão exclusiva de patrimônio
   - Acordo pré-nupcial válido
 
-### Jurisprudência do Tribunal de Justica estadual
+### Jurisprudência do Tribunal de Justiça estadual
 - **Tendência**: Manutenção da partilha igualitária
 - **Precedentes recentes**:
   - Apelação 1234567/SP: Comunicabilidade presumida
@@ -63,15 +63,15 @@ draft: false
 ## Estrutura para Análise FIRAC+
 - **Fato**: Aquisição do imóvel durante o casamento
 - **Questão**: Comunicabilidade e forma de partilha
-- **Regra**: Art. 1.572 CC e jurisprudência do Tribunal de Justica estadual
+- **Regra**: Art. 1.572 CC e jurisprudência do Tribunal de Justiça estadual
 - **Aplicação**: Análise das provas e recursos
 - **Conclusão**: Definição da partilha adequada
 
 ## Metadados para Pesquisa
 - **CDD**: 347.63 (Direito de Família - Partilha de Bens)
-- **Tribunal**: Tribunal de Justica estadual
+- **Tribunal**: Tribunal de Justiça estadual
 - **Período**: 2010-2024
 - **Palavras-chave**: partilha, comunicabilidade, meação, bem de família
 ---
 
-*Este artigo preserva a privacidade dos envolvidos. Nomes e dados pessoais foram anonimizados conforme a Lei Geral de Proteção de Dados (LGPD). O conteudo jurisprudencial e doutrinario e apresentado como referencia academica.*
+*Este artigo preserva a privacidade dos envolvidos. Nomes e dados pessoais foram anonimizados conforme a Lei Geral de Proteção de Dados (LGPD). O conteúdo jurisprudencial e doutrinário é apresentado como referência acadêmica.*

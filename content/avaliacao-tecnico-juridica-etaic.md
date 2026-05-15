@@ -97,4 +97,4 @@ draft: false
 }
 ```
 ---
-*Este artigo preserva a privacidade dos envolvidos. Dados pessoais, processuais e de localizacao foram anonimizados conforme a Lei Geral de Proteção de Dados (LGPD).*
+*Este artigo preserva a privacidade dos envolvidos. Dados pessoais, processuais e de localização foram anonimizados conforme a Lei Geral de Proteção de Dados (LGPD).*

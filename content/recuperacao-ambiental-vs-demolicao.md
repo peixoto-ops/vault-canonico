@@ -1,6 +1,6 @@
 ---
-title: Recuperacao Ambiental vs Demolicao — Entre o Dever de Punir e o Dever de Reparar
-description: Analise aprofundada sobre direito ambiental, ETAIC, PRAD e o conflito entre demolicao compulsoria e manutencao de edificacao em area protegida.
+title: Recuperação Ambiental vs Demolição — Entre o Dever de Punir e o Dever de Reparar
+description: Análise aprofundada sobre direito ambiental, ETAIC, PRAD e o conflito entre demolição compulsória e manutenção de edificação em área protegida.
 date: 2026-05-13
 tags:
   - direito-ambiental
@@ -14,17 +14,17 @@ draft: false
 
 ## Resumo dos Fatos que Originam o Conflito
 
-A situação fática que culminou no presente processo administrativo teve início nos primeiros meses de 2022. Naquela ocasião, um evento natural de fortes chuvas provocou um deslizamento de terra no imovel rural, atingindo e danificando uma edificação que já existia no local e obstruindo o acesso.
+A situação fática que culminou no presente processo administrativo teve início nos primeiros meses de 2022. Naquela ocasião, um evento natural de fortes chuvas provocou um deslizamento de terra no imóvel rural, atingindo e danificando uma edificação que já existia no local e obstruindo o acesso.
 
-Em resposta a este evento, a proprietária iniciou trabalhos para limpeza do terreno, remoção de lama e restauração do acesso. No entanto, conforme apurado em fiscalização do orgao ambiental federal competente, essas ações ultrapassaram a mera limpeza e evoluíram para uma intervenção significativa no terreno, que incluiu terraplanagem, supressão de vegetação nativa em estágio médio de regeneração e, por fim, a **construção de um novo imóvel tipo chalé** no local.
+Em resposta a este evento, a proprietária iniciou trabalhos para limpeza do terreno, remoção de lama e restauração do acesso. No entanto, conforme apurado em fiscalização do órgão ambiental federal competente, essas ações ultrapassaram a mera limpeza e evoluíram para uma intervenção significativa no terreno, que incluiu terraplanagem, supressão de vegetação nativa em estágio médio de regeneração e, por fim, a **construção de um novo imóvel tipo chalé** no local.
 
-Por se tratar de uma intervenção em área protegida (APA da Serra da Mantiqueira) que impediu a regeneração natural, a conduta foi caracterizada como infração ambiental. Em **28 de setembro de 2023**, o orgao ambiental federal competente formalizou a autuação por meio do **Auto de Infracao**.
+Por se tratar de uma intervenção em área protegida (APA da Serra da Mantiqueira) que impediu a regeneração natural, a conduta foi caracterizada como infração ambiental. Em **28 de setembro de 2023**, o órgão ambiental federal competente formalizou a autuação por meio do **Auto de Infração**.
 
 Esta autuação deu origem ao presente processo administrativo e a um Acordo de Não Persecução Penal (ANPP), cuja principal controvérsia técnica e jurídica é a definição da medida reparatória mais adequada para a nova edificação: a sua **demolição compulsória**, visando o retorno ao estado anterior, ou a sua **manutenção**, condicionada à execução de um projeto de recuperação ambiental que compense o dano e se prove, tecnicamente, uma solução de menor impacto global. É este o conflito que o Estudo Técnico de Avaliação de Impactos Comparativos (ETAIC) se propõe a resolver.
 
 ## Contexto, Problema e Questão a Ser Investigada
 
-A presente análise origina-se de uma infração ambiental, consubstanciada no Auto de Infracao, que apurou danos a uma área de **0,065 hectares (650 m²)** de vegetação nativa do Bioma Mata Atlântica, em estágio secundário de regeneração. O dano ocorreu no imóvel rural imovel rural, localizado em municipio da regiao Sudeste, dentro dos limites da Área de Proteção Ambiental (APA) da Serra da Mantiqueira, uma Unidade de Conservação de Uso Sustentável sob gestão do orgao ambiental federal competente.
+A presente análise origina-se de uma infração ambiental, consubstanciada no Auto de Infração, que apurou danos a uma área de **0,065 hectares (650 m²)** de vegetação nativa do Bioma Mata Atlântica, em estágio secundário de regeneração. O dano ocorreu no imóvel rural imóvel rural, localizado em município da região Sudeste, dentro dos limites da Área de Proteção Ambiental (APA) da Serra da Mantiqueira, uma Unidade de Conservação de Uso Sustentável sob gestão do órgão ambiental federal competente.
 
 A infração consistiu na supressão de vegetação e terraplanagem, associada à construção de uma edificação de pequeno porte (um chalé de **64 m²**). Visando a reparação do dano, foi celebrado um Acordo de Não Persecução Penal (ANPP) entre a Interessada e o Ministério Público Federal, cuja principal obrigação é a apresentação e execução de um Projeto de Recuperação de Área Degradada (PRAD) que garanta a restauração integral do ecossistema afetado.
 
@@ -32,7 +32,7 @@ O PRAD (versão PRAD revisado) foi elaborado por técnico habilitado e propõe u
 
 ## Premissas Legais: O Arcabouço Jurídico para a Decisão
 
-A decisão a ser proferida por este orgao ambiental competente não é um ato discricionário, mas sim um ato vinculado à estrita observância de um conjunto de normas e princípios que regem a matéria ambiental e o direito administrativo. As premissas a seguir delineiam o caminho legal que deve ser percorrido.
+A decisão a ser proferida por este órgão ambiental competente não é um ato discricionário, mas sim um ato vinculado à estrita observância de um conjunto de normas e princípios que regem a matéria ambiental e o direito administrativo. As premissas a seguir delineiam o caminho legal que deve ser percorrido.
 
 **1. O Dever Constitucional de Reparação Efetiva**
 
@@ -56,9 +56,9 @@ O § 3º do Art. 19 não é uma regra isolada, mas a materialização do **Princ
 
 Qualquer decisão que opte por uma medida mais gravosa (demolição) quando existe uma alternativa menos prejudicial e igualmente eficaz (manutenção + PRAD) é, por definição, uma decisão desproporcional e, portanto, ilegal.
 
-**4. A Obrigatoriedade do Rito Técnico (IN orgao ambiental federal competente nº 11/2014)**
+**4. A Obrigatoriedade do Rito Técnico (IN órgão ambiental federal competente nº 11/2014)**
 
-A própria normativa interna deste Instituto, a **Instrução Normativa nº 11/2014**, detalha o procedimento para casos como este. O Art. 11 da referida norma estabelece os requisitos para o **Estudo Técnico de Avaliação de Impactos Comparativos (ETAIC)**, confirmando que a análise comparativa entre demolição e manutenção é o rito obrigatório e o instrumento adequado para fornecer ao gestor a fundamentação técnica para sua decisão. A apresentação do ETAIC anexo, portanto, não é mera formalidade, mas o cumprimento estrito do procedimento estabelecido pelo próprio orgao ambiental federal competente.
+A própria normativa interna deste Instituto, a **Instrução Normativa nº 11/2014**, detalha o procedimento para casos como este. O Art. 11 da referida norma estabelece os requisitos para o **Estudo Técnico de Avaliação de Impactos Comparativos (ETAIC)**, confirmando que a análise comparativa entre demolição e manutenção é o rito obrigatório e o instrumento adequado para fornecer ao gestor a fundamentação técnica para sua decisão. A apresentação do ETAIC anexo, portanto, não é mera formalidade, mas o cumprimento estrito do procedimento estabelecido pelo próprio órgão ambiental federal competente.
 
 **Síntese das Premissas:**
 

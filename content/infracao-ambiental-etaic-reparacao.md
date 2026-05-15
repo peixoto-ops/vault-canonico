@@ -23,175 +23,175 @@ anonimizados conforme a LGPD (Lei 13.709/2018).
 --- -----------------------------------------------------------------------
 
 --- -----------------------------------------------------------------------
-1. INTRODUCAO
+1. INTRODUÇÃO
 --- -----------------------------------------------------------------------
 
-A situacao fatica que culminou no presente processo administrativo teve
-inicio nos primeiros meses de 2022. Na ocasiao, um evento natural de fortes
+A situação fática que culminou no presente processo administrativo teve
+início nos primeiros meses de 2022. Na ocasião, um evento natural de fortes
 chuvas provocou um deslizamento de terra em propriedade rural, atingindo e
-danificando uma edificacao que ja existia no local e obstruindo o acesso.
+danificando uma edificação que já existia no local e obstruindo o acesso.
 
-Em resposta a este evento, a proprietaria iniciou trabalhos para limpeza do
-terreno, remocao de lama e restauracao do acesso. No entanto, conforme
-apurado em fiscalizacao do orgao ambiental federal, essas acoes
-ultrapassaram a mera limpeza e evoluíram para uma intervencao significativa
-no terreno, que incluiu terraplanagem, supressao de vegetacao nativa em
-estagio medio de regeneracao e, por fim, a construcao de um novo imovel
-tipo chale no local.
+Em resposta a este evento, a proprietária iniciou trabalhos para limpeza do
+terreno, remoção de lama e restauração do acesso. No entanto, conforme
+apurado em fiscalização do órgão ambiental federal, essas ações
+ultrapassaram a mera limpeza e evoluíram para uma intervenção significativa
+no terreno, que incluiu terraplanagem, supressão de vegetação nativa em
+estágio médio de regeneração e, por fim, a construção de um novo imóvel
+tipo chalé no local.
 
-Por se tratar de uma intervencao em area protegida (unidade de conservacao
-federal) que impediu a regeneracao natural, a conduta foi caracterizada
-como infracao ambiental. Em 28 de setembro de 2023, o orgao ambiental
-federal formalizou a autuacao por meio do auto de infracao.
+Por se tratar de uma intervenção em área protegida (unidade de conservação
+federal) que impediu a regeneração natural, a conduta foi caracterizada
+como infração ambiental. Em 28 de setembro de 2023, o órgão ambiental
+federal formalizou a autuação por meio do auto de infração.
 
-Esta autuacao deu origem ao presente processo administrativo e a um acordo
-de nao persecucao penal, cuja principal controversia tecnica e juridica e a
-definicao da medida reparatoria mais adequada para a nova edificacao: a sua
-demolicao compulsoria, visando o retorno ao estado anterior, ou a sua
-manutencao, condicionada a execucao de um projeto de recuperacao ambiental
-que compense o dano e se prove, tecnicamente, uma solucao de menor impacto
-global. E este o conflito que o Estudo Tecnico de Avaliacao de Impactos
-Comparativos (ETAIC) se propoe a resolver.
+Esta autuação deu origem ao presente processo administrativo e a um acordo
+de não persecução penal, cuja principal controvérsia técnica e jurídica e a
+definição da medida reparatória mais adequada para a nova edificação: a sua
+demolição compulsória, visando o retorno ao estado anterior, ou a sua
+manutenção, condicionada a execução de um projeto de recuperação ambiental
+que compense o dano e se prove, tecnicamente, uma solução de menor impacto
+global. E este o conflito que o Estudo Técnico de Avaliação de Impactos
+Comparativos (ETAIC) se propõe a resolver.
 
 --- -----------------------------------------------------------------------
-2. CONTEXTO, PROBLEMA E QUESTAO INVESTIGADA
+2. CONTEXTO, PROBLEMA E QUESTÃO INVESTIGADA
 --- -----------------------------------------------------------------------
 
-A presente analise origina-se de uma infracao ambiental, consubstanciada no
-auto de infracao, que apurou danos a uma area de 0,065 hectares (650 m2) de
-vegetacao nativa do Bioma Mata Atlantica, em estagio secundario de
-regeneracao. O dano ocorreu em propriedade rural, localizada em municipio
-da regiao Sudeste, dentro dos limites de unidade de conservacao federal de
-uso sustentavel sob gestao do orgao ambiental federal.
+A presente análise origina-se de uma infração ambiental, consubstanciada no
+auto de infração, que apurou danos a uma área de 0,065 hectares (650 m2) de
+vegetação nativa do Bioma Mata Atlântica, em estágio secundário de
+regeneração. O dano ocorreu em propriedade rural, localizada em município
+da região Sudeste, dentro dos limites de unidade de conservação federal de
+uso sustentável sob gestão do órgão ambiental federal.
 
-A infracao consistiu na supressao de vegetacao e terraplanagem, associada a
-construcao de uma edificacao de pequeno porte (um chale de 64 m2). Visando
-a reparacao do dano, foi celebrado um acordo de nao persecucao penal entre
-a parte interessada e o Ministerio Publico Federal, cuja principal
-obrigacao e a apresentacao e execucao de um Projeto de Recuperacao de Area
-Degradada (PRAD) que garanta a restauracao integral do ecossistema
+A infração consistiu na supressão de vegetação e terraplanagem, associada a
+construção de uma edificação de pequeno porte (um chalé de 64 m2). Visando
+a reparação do dano, foi celebrado um acordo de não persecução penal entre
+a parte Interessada e o Ministério Público Federal, cuja principal
+obrigação é a apresentação e execução de um Projeto de Recuperação de Área
+Degradada (PRAD) que garanta a restauração integral do ecossistema
 afetado.
 
-O PRAD foi elaborado por tecnico habilitado e propoe uma solucao robusta,
-que nao se limita a area da infracao, mas abrange uma area total de
-intervencao de 1.499 m2, adotando uma abordagem ecossistemica para garantir
-a conectividade e resiliencia da paisagem local.
+O PRAD foi elaborado por técnico habilitado e propõe uma solução robusta,
+que não se limita a área da infração, mas abrange uma área total de
+intervenção de 1.499 m2, adotando uma abordagem ecossistêmica para garantir
+a conectividade e resiliência da paisagem local.
 
 --- -----------------------------------------------------------------------
-3. PREMISSAS LEGAIS: O ARCABOUCO JURIDICO PARA A DECISAO
+3. PREMISSAS LEGAIS: O ARCABOUÇO JURÍDICO PARA A DECISÃO
 --- -----------------------------------------------------------------------
 
-A decisao a ser proferida pelo orgao ambiental federal nao e um ato
-discricionario, mas sim um ato vinculado a estrita observancia de um
-conjunto de normas e principios que regem a materia ambiental e o direito
+A decisão a ser proferida pelo órgão ambiental federal não é um ato
+discricionário, mas sim um ato vinculado a estrita observância de um
+conjunto de normas e princípios que regem a matéria ambiental e o direito
 administrativo. As premissas a seguir delineiam o caminho legal que deve
 ser percorrido.
 
-3.1. O Dever Constitucional de Reparacao Efetiva
+3.1. O Dever Constitucional de Reparação Efetiva
 
-A base de toda a questao reside no Art. 225 da Constituicao Federal, que
-impoe ao Poder Publico e a coletividade o dever de defender e preservar o
+A base de toda a questão reside no Art. 225 da Constituição Federal, que
+impõe ao Poder Público e a coletividade o dever de defender e preservar o
 meio ambiente. O § 3 do mesmo artigo estabelece que as condutas lesivas ao
-meio ambiente sujeitarao os infratores a sancoes, independentemente da
-obrigacao de reparar os danos causados. O fim ultimo da atuacao estatal nao
-e a punicao pela punicao, mas a efetiva reparacao do dano, buscando o
-melhor resultado ecologico possivel.
+meio ambiente sujeitarão os infratores a sanções, independentemente da
+obrigação de reparar os danos causados. O fim último da atuação estatal não
+é a punição pela punição, mas a efetiva reparação do dano, buscando o
+melhor resultado ecológico possível.
 
-3.2. A Previsao Especifica da Nao Demolicao (Decreto n 6.514/2008)
+3.2. A Previsão Específica da Não Demolição (Decreto n 6.514/2008)
 
-A Lei de Crimes Ambientais (Lei n 9.605/98) e regulamentada pelo Decreto n
-6.514/2008, que detalha as sancoes administrativas. Embora a demolicao de
-obra seja uma das sancoes previstas, o proprio decreto, em um ato de
-racionalidade legislativa, estabelece uma excecao fundamental. O Art. 19, §
-3, e a norma central para o deslinde deste caso:
+A Lei de Crimes Ambientais (Lei n 9.605/98) é regulamentada pelo Decreto n
+6.514/2008, que detalha as sanções administrativas. Embora a demolição de
+obra seja uma das sanções previstas, o próprio decreto, em um ato de
+racionalidade legislativa, estabelece uma exceção fundamental. O Art. 19, §
+3, é a norma central para o deslinde deste caso:
 
     Art. 19. [...]
-    § 3 Nao sera aplicada a penalidade de demolicao quando, mediante laudo
-    tecnico, for comprovado que o desfazimento podera trazer piores
-    impactos ambientais que sua manutencao.
+    § 3 Não será aplicada a penalidade de demolição quando, mediante laudo
+    técnico, for comprovado que o desfazimento poderá trazer piores
+    impactos ambientais que sua manutenção.
 
-Esta norma e imperativa. Ela nao faculta ao administrador, mas impoe que a
-demolicao seja afastada diante de prova tecnica que demonstre sua
+Esta norma é imperativa. Ela não faculta ao administrador, mas impõe que a
+demolição seja afastada diante de prova técnica que demonstre sua
 desvantagem ambiental. A lei cria, portanto, um mecanismo para que a
-decisao seja pautada pela ciencia e pelo resultado pratico, e nao por um
+decisão seja pautada pela ciência e pelo resultado prático, e não por um
 automatismo punitivo. O presente processo, com a juntada do ETAIC,
-enquadra-se precisamente nesta hipotese legal.
+enquadra-se precisamente nesta hipótese legal.
 
-3.3. O Principio da Proporcionalidade como Vetor da Decisao Administrativa
+3.3. O Princípio da Proporcionalidade como Vetor da Decisão Administrativa
 
-O § 3 do Art. 19 nao e uma regra isolada, mas a materializacao do
-Principio da Proporcionalidade, que rege toda a Administracao Publica (Lei
-n 9.784/99, Art. 2). Este principio veda atos excessivos e determina que a
+O § 3 do Art. 19 não é uma regra isolada, mas a materialização do
+Princípio da Proporcionalidade, que rege toda a Administração Pública (Lei
+n 9.784/99, Art. 2). Este princípio veda atos excessivos e determina que a
 medida escolhida pelo administrador deve ser:
 
-a) Adequada: idonea para atingir o fim desejado (a reparacao ambiental).
-b) Necessaria: a menos gravosa dentre as opcoes disponiveis que alcancam o
+a) Adequada: idônea para atingir o fim desejado (a reparação ambiental).
+b) Necessária: a menos gravosa dentre as opções disponíveis que alcançam o
    mesmo fim.
-c) Proporcional em sentido estrito: onde os beneficios da medida superam os
-   sacrificios que ela impoe.
+c) Proporcional em sentido estrito: onde os benefícios da medida superam os
+   sacrifícios que ela impõe.
 
-Qualquer decisao que opte por uma medida mais gravosa (demolicao) quando
-existe uma alternativa menos prejudicial e igualmente eficaz (manutencao
-com PRAD) e, por definicao, uma decisao desproporcional e, portanto,
+Qualquer decisão que opte por uma medida mais gravosa (demolição) quando
+existe uma alternativa menos prejudicial e igualmente eficaz (manutenção
+com PRAD) é, por definição, uma decisão desproporcional e, portanto,
 ilegal.
 
-3.4. A Obrigatoriedade do Rito Tecnico (Instrucao Normativa n 11/2014)
+3.4. A Obrigatoriedade do Rito Técnico (Instrução Normativa n 11/2014)
 
-A propria normativa interna do orgao ambiental federal, a Instrucao
+A própria normativa interna do órgão ambiental federal, a Instrução
 Normativa n 11/2014, detalha o procedimento para casos como este. O Art. 11
-da referida norma estabelece os requisitos para o Estudo Tecnico de
-Avaliacao de Impactos Comparativos (ETAIC), confirmando que a analise
-comparativa entre demolicao e manutencao e o rito obrigatorio e o
-instrumento adequado para fornecer ao gestor a fundamentacao tecnica para
-sua decisao. A apresentacao do ETAIC, portanto, nao e mera formalidade, mas
+da referida norma estabelece os requisitos para o Estudo Técnico de
+Avaliação de Impactos Comparativos (ETAIC), confirmando que a análise
+comparativa entre demolição e manutenção e o rito obrigatório e o
+instrumento adequado para fornecer ao gestor a fundamentação técnica para
+sua decisão. A apresentação do ETAIC, portanto, não é mera formalidade, mas
 o cumprimento estrito do procedimento estabelecido.
 
-3.5. Sintese das Premissas
+3.5. Síntese das Premissas
 
-Em suma, o arcabouco legal aplicavel determina que: (i) o objetivo final e
-a reparacao efetiva do dano; (ii) a demolicao deve ser afastada se um laudo
-tecnico comprovar que ela e ambientalmente pior; (iii) esta decisao deve
-ser pautada pelo principio da proporcionalidade; e (iv) o ETAIC e o
-instrumento processual correto para essa comprovacao. E sob a luz destas
-premissas que os fatos, o laudo tecnico e os requerimentos devem ser
+Em suma, o arcabouço legal aplicável determina que: (i) o objetivo final é
+a reparação efetiva do dano; (ii) a demolição deve ser afastada se um laudo
+técnico comprovar que ela é ambientalmente pior; (iii) esta decisão deve
+ser pautada pelo princípio da proporcionalidade; e (iv) o ETAIC é o
+instrumento processual correto para essa comprovação. É sob a luz destas
+premissas que os fatos, o laudo técnico e os requerimentos devem ser
 analisados.
 
 --- -----------------------------------------------------------------------
-4. OBJETIVO E CRITERIOS DA ANALISE TECNICA
+4. OBJETIVO E CRITÉRIOS DA ANÁLISE TÉCNICA
 --- -----------------------------------------------------------------------
 
 Como analista ambiental, busca-se avaliar comparativamente os impactos da
-demolicao versus manutencao do chale de 64 m2 para determinar a solucao
-que proporciona o melhor resultado ecologico liquido, de modo que possa
-fundamentar tecnicamente a decisao mais adequada para a recuperacao
-integral da area degradada.
+demolição versus manutenção do chalé de 64 m2 para determinar a solução
+que proporciona o melhor resultado ecológico líquido, de modo que possa
+fundamentar tecnicamente a decisão mais adequada para a recuperação
+integral da área degradada.
 
-A analise comparativa de impactos deve quantificar os impactos negativos da
-demolicao (geracao de residuos, risco de erosao, compactacao do solo)
-versus os impactos da manutencao. A analise do ganho ecologico liquido deve
-demonstrar qual cenario promove recuperacao mais eficaz na area total de
-intervencao. A avaliacao de eficiencia de recursos deve comparar o custo
-financeiro e ambiental da demolicao versus o investimento em restauracao.
-Por fim, o teste de proporcionalidade deve verificar se a demolicao
-satisfaz os subprincipios da necessidade e proporcionalidade em sentido
+A análise comparativa de impactos deve quantificar os impactos negativos da
+demolição (geração de resíduos, risco de erosão, compactação do solo)
+versus os impactos da manutenção. A análise do ganho ecológico líquido deve
+demonstrar qual cenário promove recuperação mais eficaz na área total de
+intervenção. A avaliação de eficiência de recursos deve comparar o custo
+financeiro e ambiental da demolição versus o investimento em restauração.
+Por fim, o teste de proporcionalidade deve verificar se a demolição
+satisfaz os subprincípios da necessidade e proporcionalidade em sentido
 estrito.
 
 --- -----------------------------------------------------------------------
-REFERENCIAS
+REFERÊNCIAS
 --- -----------------------------------------------------------------------
 
-BRASIL. Constituicao da Republica Federativa do Brasil de 1988. Art. 225.
+BRASIL. Constituição da República Federativa do Brasil de 1988. Art. 225.
 
-BRASIL. Lei n 9.605, de 12 de fevereiro de 1998. Dispoe sobre as sancoes
+BRASIL. Lei n 9.605, de 12 de fevereiro de 1998. Dispõe sobre as sanções
 penais e administrativas derivadas de condutas e atividades lesivas ao meio
 ambiente.
 
-BRASIL. Decreto n 6.514, de 22 de julho de 2008. Dispoe sobre as infracoes
-e sancoes administrativas ao meio ambiente.
+BRASIL. Decreto n 6.514, de 22 de julho de 2008. Dispõe sobre as infrações
+e sanções administrativas ao meio ambiente.
 
 BRASIL. Lei n 9.784, de 29 de janeiro de 1999. Regula o processo
-administrativo no ambito da Administracao Publica Federal.
+administrativo no âmbito da Administração Pública Federal.
 
-BRASIL. Instrucao Normativa n 11, de 2014. Disciplina o procedimento para
-apreciacao de Estudos Tecnicos de Avaliacao de Impactos Comparativos no
-ambito do orgao ambiental federal.
+BRASIL. Instrução Normativa n 11, de 2014. Disciplina o procedimento para
+apreciação de Estudos Técnicos de Avaliação de Impactos Comparativos no
+âmbito do órgão ambiental federal.

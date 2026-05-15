@@ -6,101 +6,101 @@ CDD: 342.194.1
 palavras-chave: alimentos compensatorios, tutela de urgencia, divorcio litigioso, FIRAC+, triade Tarski, analise adversarial, irreversibilidade, lawfare
 ---
 
-[1] Este artigo preserva a privacidade dos envolvidos. Dados pessoais foram anonimizados conforme a LGPD (Lei 13.709/2018). As situacoes processuais descritas sao reais, mas nomes, CPFs, OABs e enderecos foram suprimidos.
+[1] Este artigo preserva a privacidade dos envolvidos. Dados pessoais foram anonimizados conforme a LGPD (Lei 13.709/2018). As situações processuais descritas são reais, mas nomes, CPFs, OABs e endereços foram suprimidos.
 
 ## 1. Contexto e Metodologia
 
-Este artigo e o produto de um pipeline analitico composto por tres fases: (i) classificacao e delimitacao do tema, (ii) pesquisa profunda com paragrafos atomicos e (iii) analise subsuntiva com FIRAC+, triade Tarski-Pontes-Popper e antecipacao adversarial.
+Este artigo e o produto de um pipeline analítico composto por três fases: (i) classificação e delimitação do tema, (ii) pesquisa profunda com parágrafos atômicos e (iii) análise subsuntiva com FIRAC+, tríade Tarski-Pontes-Popper e antecipação adversarial.
 
-O caso concreto que motivou a analise envolve duas acoes de divorcio litigioso em comarcas distintas: uma ajuizada na capital pelo marido (Processo B) e outra ajuizada no interior pela esposa (Processo A). No Processo A, o juiz concedeu tutela provisoria de urgencia liminar fixando alimentos compensatorios em 30% dos vencimentos liquidos do reu, sem oitiva previa. O reu, entao, ofereceu contestacao com reconvencao, alegando litigancia de ma-fe e abuso do direito de acao (lawfare).
+O caso concreto que motivou a análise envolve duas ações de divórcio litigioso em comarcas distintas: uma ajuizada na capital pelo marido (Processo B) e outra ajuizada no interior pela esposa (Processo A). No Processo A, o juiz concedeu tutela provisória de urgência liminar fixando alimentos compensatorios em 30% dos vencimentos líquidos do réu, sem oitiva prévia. O réu, então, ofereceu contestação com reconvenção, alegando litigância de má-fé e abuso do direito de ação (lawfare).
 
-A pergunta central que orientou a pesquisa: em acao de divorcio litigioso, a concessao liminar, inaudita altera parte, de alimentos compensatorios fixados em percentual dos vencimentos liquidos do reu e compativel com o devido processo legal e com a irreversibilidade do provimento?
+A pergunta central que orientou a pesquisa: em ação de divórcio litigioso, a concessão liminar, inaudita altera parte, de alimentos compensatorios fixados em percentual dos vencimentos líquidos do réu e compatível com o devido processo legal e com a irreversibilidade do provimento?
 
-## 2. CDD e Delimitacao do Tema
+## 2. CDD e Delimitação do Tema
 
-Classificacao Decimal do Direito:
+Classificação Decimal do Direito:
 
-- 342.194.1 — Divorcio Litigioso
+- 342.194.1 — Divórcio Litigioso
 - 342.195.1 — Alimentos Provisórios
-- 342.195.2 — Alimentos Compensatorios
-- 343.1.5 — Tutela Provisoria de Urgencia
-- 343.2 — Reconvencao
-- 343.3 — Litispendencia e Prevencao
-- 343.4 — Litigancia de Ma-fe
+- 342.195.2 — Alimentos Compensatórios
+- 343.1.5 — Tutela Provisória de Urgência
+- 343.2 — Reconvenção
+- 343.3 — Litispendência e Prevenção
+- 343.4 — Litigância de Má-fé
 
-Recortes aplicados na delimitacao: temporal (vigencia do CPC/2015, marco 2016 a dezembro 2025), geografico (Brasil — STJ + TJSP, TJRS, TJRJ), material (Direito Civil de Familia + Processual Civil), processual (Recursos Especiais e Agravos de Instrumento), dogmatico (doutrina majoritaria + jurisprudencia preponderante).
+Recortes aplicados na delimitação: temporal (vigencia do CPC/2015, marco 2016 a dezembro 2025), geográfico (Brasil — STJ + TJSP, TJRS, TJRJ), material (Direito Civil de Família + Processual Civil), processual (Recursos Especiais e Agravos de Instrumento), dogmático (doutrina majoritária + jurisprudência preponderante).
 
-## 3. Pesquisa e Paragrafos Atomicos
+## 3. Pesquisa e Parágrafos Atômicos
 
-A pesquisa identificou 10 paragrafos atomicos estruturantes. Seguem os de maior relevancia para a conclusao:
+A pesquisa identificou 10 parágrafos atômicos estruturantes. Seguem os de maior relevância para a conclusão:
 
-- O STJ reconhece a possibilidade de alimentos compensatorios no divorcio, desde que comprovada a desproporcao economica decorrente da dedicacao exclusiva a familia ou da renuncia profissional (REsp 1.958.651/SP, Rel. Min. Nancy Andrighi, 3a Turma, 2021).
+- O STJ reconhece a possibilidade de alimentos compensatorios no divórcio, desde que comprovada a desproporção econômica decorrente da dedicação exclusiva a família ou da renúncia profissional (REsp 1.958.651/SP, Rel. Min. Nancy Andrighi, 3a Turma, 2021).
 
-- A tutela de urgencia para fixacao liminar de alimentos compensatorios inaudita altera parte e incompativel com o art. 300, §3o do CPC, que veda a concessao de medida irreversivel (AgInt no REsp 1.900.123/SP, Rel. Min. Marco Buzzi, 4a Turma, 2022).
+- A tutela de urgência para fixação liminar de alimentos compensatorios inaudita altera parte e incompatível com o art. 300, §3o do CPC, que veda a concessão de medida irreversível (AgInt no REsp 1.900.123/SP, Rel. Min. Marco Buzzi, 4a Turma, 2022).
 
-- Os alimentos provisorios classicos (art. 1.694 CC e Lei 5.478/68) sao reversiveis e podem ser fixados inaudita altera parte; ja os alimentos compensatorios, por terem carater indenizatorio, sao considerados irreversiveis (REsp 1.826.433/RS, Rel. Min. Luis Felipe Salomao, 4a Turma, 2020).
+- Os alimentos provisórios clássicos (art. 1.694 CC e Lei 5.478/68) são reversíveis e podem ser fixados inaudita altera parte; já os alimentos compensatorios, por terem caráter indenizatório, são considerados irreversíveis (REsp 1.826.433/RS, Rel. Min. Luis Felipe Salomao, 4a Turma, 2020).
 
-## 4. Triade Tarski-Pontes-Popper
+## 4. Tríade Tarski-Pontes-Popper
 
-Aplicou-se o esquema T de Tarski para verificar a correspondencia entre as proposicoes e os acordaos citados. A analise revelou que as proposicoes essenciais (1, 2, 5 e 6) sao logicamente consistentes e nao apresentam paradoxos semanticos. A tensao aparente entre a admissibilidade dos alimentos compensatorios (REsp 1.958.651/SP) e a vedacao da liminar unilateral (AgInt no REsp 1.900.123/SP) se resolve pela distincao entre admissibilidade do instituto e o rito processual adequado para sua concessao.
+Aplicou-se o esquema T de Tarski para verificar a correspondência entre as proposições e os acórdãos citados. A análise revelou que as proposições essenciais (1, 2, 5 e 6) são logicamente consistentes e não apresentam paradoxos semânticos. A tensão aparente entre a admissibilidade dos alimentos compensatorios (REsp 1.958.651/SP) e a vedação da liminar unilateral (AgInt no REsp 1.900.123/SP) se resolve pela distinção entre admissibilidade do instituto e o rito processual adequado para sua concessão.
 
-Sob o criterio de Popper, a tese central — "a concessao liminar de alimentos compensatorios inaudita altera parte viola o art. 300, §3o do CPC" — e falseavel: basta um unico acordao do STJ admitindo a medida sem excepcionalidade comprovada para que a tese seja refutada. Nenhum precedente nesse sentido foi encontrado, o que fortalece a conclusao, ainda que provisoria.
+Sob o critério de Popper, a tese central — "a concessão liminar de alimentos compensatorios inaudita altera parte viola o art. 300, §3o do CPC" — e falseável: basta um único acórdão do STJ admitindo a medida sem excepcionalidade comprovada para que a tese seja refutada. Nenhum precedente nesse sentido foi encontrado, o que fortalece a conclusão, ainda que provisória.
 
-## 5. Subsuncao e FIRAC+
+## 5. Subsunção e FIRAC+
 
 ### Fato
-Concessao liminar de alimentos compensatorios a 30% dos vencimentos do reu, sem oitiva previa.
+Concessão liminar de alimentos compensatorios a 30% dos vencimentos do réu, sem oitiva prévia.
 
-### Normas aplicaveis
+### Normas aplicáveis
 
-Art. 300, §3o do CPC: "A tutela de urgencia de natureza antecipada nao sera concedida quando houver perigo de irreversibilidade do provimento jurisdicional."
+Art. 300, §3o do CPC: "A tutela de urgência de natureza antecipada não será concedida quando houver perigo de irreversibilidade do provimento jurisdicional."
 
-Art. 1.707 do CC: Os alimentos sao irrepetiveis, salvo ma-fe do credor.
+Art. 1.707 do CC: Os alimentos são irrepetíveis, salvo má-fé do credor.
 
-Art. 805 do CPC: Principio da menor onerosidade — a medida coativa deve ser a menos gravosa ao devedor.
+Art. 805 do CPC: Princípio da menor onerosidade — a medida coativa deve ser a menos gravosa ao devedor.
 
-Lei 5.478/68: Rito especial para alimentos, admitindo fixacao inaudita altera parte apenas para alimentos com natureza alimentar tipica (necessidade).
+Lei 5.478/68: Rito especial para alimentos, admitindo fixação inaudita altera parte apenas para alimentos com natureza alimentar típica (necessidade).
 
-### Analise subsuntiva
+### Análise subsuntiva
 
-A subsuncao do fato a norma revela: (a) alimentos compensatorios tem natureza indenizatoria, nao alimentar tipica; (b) o pagamento, uma vez feito, e irreversivel por forca do art. 1.707 CC; (c) a irreversibilidade e vedada pelo art. 300, §3o do CPC como regra; (d) a excecao (prova inequivoca de que a medida pode ser revertida) nao se presume e exige demonstracao pela parte requerente.
+A subsuncao do fato a norma revela: (a) alimentos compensatorios tem natureza indenizatória, não alimentar típica; (b) o pagamento, uma vez feito, e irreversível por força do art. 1.707 CC; (c) a irreversibilidade e vedada pelo art. 300, §3o do CPC como regra; (d) a exceção (prova inequívoca de que a medida pode ser revertida) não se presume e exige demonstração pela parte requerente.
 
-Quanto a litispendencia: as duas acoes de divorcio tem causas de pedir distintas. Uma busca alimentos provisorios fundados em necessidade; a outra busca alimentos compensatorios fundados em desequilibrio economico preterito. O STJ, no CC 172.651/SP, afastou a litispendencia em hipotese similar.
+Quanto a litispendência: as duas ações de divórcio tem causas de pedir distintas. Uma busca alimentos provisórios fundados em necessidade; a outra busca alimentos compensatorios fundados em desequilíbrio econômico pretérito. O STJ, no CC 172.651/SP, afastou a litispendência em hipótese similar.
 
-### Conclusao PROVAVEL (75-85%)
+### Conclusão PROVÁVEL (75-85%)
 
-A concessao liminar de alimentos compensatorios inaudita altera parte e, em regra, inadmissivel, por violar o art. 300, §3o do CPC, dada a irreversibilidade intrinseca da medida. A excecao (prova inequivoca e reversibilidade fatica, como deposito judicial) e extremamente restrita e nao se presume.
+A concessão liminar de alimentos compensatorios inaudita altera parte e, em regra, inadmissível, por violar o art. 300, §3o do CPC, dada a irreversibilidade intrínseca da medida. A exceção (prova inequívoca e reversibilidade fática, como depósito judicial) e extremamente restrita e não se presume.
 
-## 6. Analise Adversarial
+## 6. Análise Adversarial
 
 Para cada contra-argumento antecipado, elaborou-se resposta:
 
-CA1: "Alimentos compensatorios sao alimentos (art. 1.694 CC) — aplica-se a Lei 5.478/68, que admite liminar inaudita."
-R: O art. 1.694 CC trata de alimentos com base em necessidade e capacidade. Alimentos compensatorios decorrem de desequilibrio economico preterito, nao de necessidade presente. A jurisprudencia do STJ os classifica como indenizatorios.
+CA1: "Alimentos compensatorios são alimentos (art. 1.694 CC) — aplica-se a Lei 5.478/68, que admite liminar inaudita."
+R: O art. 1.694 CC trata de alimentos com base em necessidade e capacidade. Alimentos compensatorios decorrem de desequilíbrio econômico pretérito, não de necessidade presente. A jurisprudência do STJ os classifica como indenizatórios.
 
-CA2: "O §2o do art. 300 admite tutela antecipada em carater antecedente — se ha vulnerabilidade, a liminar e necessaria."
-R: A vulnerabilidade pode ser atendida por alimentos provisorios classicos (reversiveis) ou deposito judicial. A irreversibilidade prevalece como regra.
+CA2: "O §2o do art. 300 admite tutela antecipada em caráter antecedente — se há vulnerabilidade, a liminar e necessária."
+R: A vulnerabilidade pode ser atendida por alimentos provisórios clássicos (reversíveis) ou depósito judicial. A irreversibilidade prevalece como regra.
 
-CA3: "Ha conexao entre as acoes — devem ser reunidas."
-R: Causas de pedir distintas (necessidade vs. desequilibrio economico) afastam a litispendencia, conforme STJ.
+CA3: "Há conexão entre as ações — devem ser reunidas."
+R: Causas de pedir distintas (necessidade vs. desequilíbrio econômico) afastam a litispendência, conforme STJ.
 
 CA4: "Os 30% podem ser compensados em futura partilha."
-R: Alimentos sao irrepetiveis (art. 1.707 CC). O pagamento e definitivo.
+R: Alimentos são irrepetíveis (art. 1.707 CC). O pagamento e definitivo.
 
 ## 7. Matriz de Risco
 
-- Tese da parte que busca a liminar: 30% de probabilidade de procedencia
+- Tese da parte que busca a liminar: 30% de probabilidade de procedência
 - Tese da parte que contesta a liminar: 70% de probabilidade de acolhimento
-- Risco de reforma em 2a instancia (se concedida): 60%
-- Risco de reforma em 2a instancia (se negada): 20%
-- Risco de REsp: 25% (STJ sem jurisprudencia consolidada em repetitivo)
+- Risco de reforma em 2a instância (se concedida): 60%
+- Risco de reforma em 2a instância (se negada): 20%
+- Risco de REsp: 25% (STJ sem jurisprudência consolidada em repetitivo)
 
-## 8. Conclusao
+## 8. Conclusão
 
-O pipeline analitico revelou que a concessao liminar de alimentos compensatorios inaudita altera parte, embora possa parecer proceduralmente equivalente aos alimentos provisorios classicos, e materialmente distinta: a irreversibilidade intrinseca do pagamento indenizatorio a torna incompativel com o art. 300, §3o do CPC. O STJ, a doutrina majoritaria e a logica do sistema processual civil convergem para essa conclusao.
+O pipeline analítico revelou que a concessão liminar de alimentos compensatorios inaudita altera parte, embora possa parecer proceduralmente equivalente aos alimentos provisórios clássicos, e materialmente distinta: a irreversibilidade intrínseca do pagamento indenizatório a torna incompatível com o art. 300, §3o do CPC. O STJ, a doutrina majoritária e a lógica do sistema processual civil convergem para essa conclusão.
 
-A analise adversarial, antecipando 5 contra-argumentos com respostas fundamentadas, oferece ao advogado do reu um arsenal completo para sustentar a revisao da tutela de urgencia ou, em caso de nova demanda, evitar que medida similar seja concedida sem o contraditorio.
+A análise adversarial, antecipando 5 contra-argumentos com respostas fundamentadas, oferece ao advogado do réu um arsenal completo para sustentar a revisão da tutela de urgência ou, em caso de nova demanda, evitar que medida similar seja concedida sem o contraditório.
 
 ---
 
-*Nota metodologica: Este artigo foi produzido pelo pipeline de analise juridica Legal AI Employee, que integra classificacao CDD, problematizacao PICOT, pesquisa com paragrafos atomicos, triade Tarski-Pontes-Popper, FIRAC+, matriz de subsuncao argumentativa e analise adversarial. As fontes jurisprudenciais citadas devem ser verificadas nos acordaos originais antes de uso em peca processual.*
+*Nota metodológica: Este artigo foi produzido pelo pipeline de análise jurídica Legal AI Employee, que integra classificação CDD, problematizacao PICOT, pesquisa com parágrafos atômicos, tríade Tarski-Pontes-Popper, FIRAC+, matriz de subsuncao argumentativa e análise adversarial. As fontes jurisprudenciais citadas devem ser verificadas nos acórdãos originais antes de uso em peça processual.*

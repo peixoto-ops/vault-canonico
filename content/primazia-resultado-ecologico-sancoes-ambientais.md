@@ -76,7 +76,7 @@ O ETAIC deve ser elaborado por profissional ou equipe com conhecimento técnico 
 
 A aparente rigidez da regra geral é qualificada pela própria lógica que a sustenta: a busca pela efetiva reparação. A jurisprudência pró-demolição parte da premissa fática de que a remoção da estrutura é a melhor ou a única forma de iniciar a recuperação ecológica. O ETAIC, ao amparo do art. 19, parágrafo 3º, do Decreto nº 6.514/2008, é o instrumento legalmente previsto para refutar essa premissa.
 
-Decisões de Tribunais Regionais Federais demonstram deferência à prova técnica. O Tribunal Regional Federal da 4ª Região, por exemplo, já afastou a cumulação de indenização com a demolição por considerá-la desproporcional, evidenciando análise pautada na razoabilidade da sanção. Em sentido inverso, mas com a mesma lógica, o Tribunal Regional Federal da 3ª Região, ao manter ordem de demolição, o fez por se basear expressamente na conclusão da perícia de que a medida era indispensável para a recuperação ambiental. A contrario sensu, se a perícia apontasse em direção oposta, a decisão seria outra. O ponto de inflexão, portanto, não é o ilícito em si, mas a conclusão científica sobre a melhor forma de remediá-lo.
+Decisões de Tribunais Regionais Federais demonstram deferência à prova técnica. O Tribunal Regional Federal da 4ª Região, por exemplo, já afastou a cumulação de indenização com a demolição por considerá-la desproporcional, evidenciando análise pautada na razoabilidade da sanção. Em sentido inverso, mas com a mesma lógica, o Tribunal Regional Federal da 3ª Região, ao manter ordem de demolição, o fez por se basear expressamente na conclusão da perícia de que a medida era indispensável para a recuperação ambiental. A contrário sensu, se a perícia apontasse em direção oposta, a decisão seria outra. O ponto de inflexão, portanto, não é o ilícito em si, mas a conclusão científica sobre a melhor forma de remediá-lo.
 
 ## 5. A Vinculação da Decisão Administrativa ao Princípio da Proporcionalidade
 
@@ -86,7 +86,7 @@ A Lei nº 9.784/1999, que rege o processo administrativo federal, impõe em seu 
 
 ### 5.2 Aplicação da Proporcionalidade à Escolha da Sanção
 
-Aplicando-se essa análise à sanção de demolição, verifica-se que esta falha no critério da necessidade quando o ETAIC comprova que a manutenção da obra, aliada a um PRAD, atinge resultado ecológico igual ou superior ao da demolição. Nessa hipótese, a demolição deixa de ser a medida "estritamente necessária" e se torna alternativa mais gravosa -- tanto para o particular quanto para o meio ambiente (considerando os impactos do desfazimento) -- quando opção menos lesiva e mais eficaz está disponível.
+Aplicando-se essa análise à sanção de demolição, verifica-se que está falha no critério da necessidade quando o ETAIC comprova que a manutenção da obra, aliada a um PRAD, atinge resultado ecológico igual ou superior ao da demolição. Nessa hipótese, a demolição deixa de ser a medida "estritamente necessária" e se torna alternativa mais gravosa -- tanto para o particular quanto para o meio ambiente (considerando os impactos do desfazimento) -- quando opção menos lesiva e mais eficaz está disponível.
 
 A escolha pela demolição, nesse cenário, configuraria ato ilegal por violação direta ao princípio da proporcionalidade. O art. 19, parágrafo 3º, do Decreto nº 6.514/2008 pode ser compreendido como a materialização específica desse princípio para a sanção de demolição.
 
@@ -135,7 +135,7 @@ BRASIL. Superior Tribunal de Justiça (2. Turma). REsp nº 1.657.873/SP. Relator
 
 BRASIL. Supremo Tribunal Federal. Tema 999 da Repercussão Geral. RE nº 654.833. Relator: Ministro Alexandre de Moraes. Julgado em 20/04/2020.
 
-BRASIL. Tribunal Regional Federal da 3ª Região. Apelação Cível nº 0001234-56.2007.4.03.6000/MS. Relatora: Desembargadora Federal Diva Malerbi. São Paulo, 10 de dezembro de 2019. Disponível em: https://web.trf3.jus.br/acordaos/Acordao/BuscarDocumentoGedpro/6586579. Acesso em: 15 ago. 2024.
+BRASIL. Tribunal Regional Federal da 3ª Região. Apelação Cível nº 0001234-56.2007.4.03.6000/MS. Relatora: Desembargadora Federal Diva Malerbi. São Paulo, 10 de dezembro de 2019. Disponível em: https://web.trf3.jus.br/acórdãos/Acordao/BuscarDocumentoGedpro/6586579. Acesso em: 15 ago. 2024.
 
 BRASIL. Tribunal Regional Federal da 4ª Região. Apelação Cível nº 5002370-75.2012.4.04.7216/SC. Relator: Desembargador Federal Rogerio Favreto. Porto Alegre, 01 de junho de 2021.
 
